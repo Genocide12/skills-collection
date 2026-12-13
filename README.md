@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Коллекция из десяти специализированных наборов инструкций для AI-агентов. [Русская версия](README.ru.md); подробная английская документация — ниже.
+
+**EN.** Collection of ten specialist instruction sets for AI agents. [Russian version](README.ru.md); detailed English documentation follows.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/skills-collection)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # skills-collection
 
 **English** | [Русский](README.ru.md)
