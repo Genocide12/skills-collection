@@ -1,0 +1,9 @@
+{
+  "name": "github-dev",
+  "description": "Полная интеграция с GitHub: управление репозиториями, PR, issues, workflows через gh CLI и GitHub MCP Server.",
+  "suggestedPrompts": [
+    "Покажи мои последние репозитории на GitHub",
+    "Создай новый репозиторий и запуш туда проект",
+    "Покажи открытые PR и issues"
+  ]
+}
