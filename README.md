@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="GEN Skills — project cover" width="100%"></p>
+
+# GEN Skills
+
+[Русский](#русский) · [English](#english) · [Website](https://genocide12.github.io/skills-collection/) · [Releases](https://github.com/Genocide12/skills-collection/releases) · [Issues](https://github.com/Genocide12/skills-collection/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Коллекция из десяти специализированных наборов инструкций для AI-агентов. [Русская версия](README.ru.md); подробная английская документация — ниже.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Collection of ten specialist instruction sets for AI agents. [Russian version](README.ru.md); detailed English documentation follows.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
